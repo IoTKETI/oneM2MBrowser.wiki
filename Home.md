@@ -35,3 +35,6 @@ When you start the oneM2MBrowser you will get a window as above.
 4. This is resource tree viewer of oneM2MBrowser. In here you can see all the child resources of the resource which you input in the ① area. If some new resource was be created or some resource was deleted then it will synchronously display on the viewer. In the version 1.0.3.5 we have already added the resource creation and deleting function. So user can use the mouse to right click resource for create and delete resource directly.
 5. Show the resource color of each supported resource type.
 6. Show the resource information. In oneM2M standard, each type of resource has a series of attributes and it can be serialize to a JSON or XML string message.
+
+# References
+* [Mobius API Document](http://www.iotocean.org)
