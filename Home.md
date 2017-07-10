@@ -26,7 +26,7 @@ The oneM2MBrowser connects with Mobius IoT Server Platform and MQTT Broker. Mobi
 <br/>
 The oneM2MBrowser architecture can be divided into four big modules. "NotificationReceiver" can receive MQTT notification message and parse it then add or delete matched resource in "ResourceManager". "ResourceManager" provide a series of oneM2M API accessing function and it can discovery Mobius inside resource structure by these API then store it in the memory as objects. "GUI" provides some windows and dialogs for user interaction. "ConfigLoader" is used to store local application parameter.
 
-# Excution and UI
+# User Interface
 ![1](https://user-images.githubusercontent.com/29790334/28005670-dcab413e-6586-11e7-8fae-0c6a6fb000d6.png)
 When you start the oneM2MBrowser you will get a window as above.
 1. A text box for input resource path. In oneM2M standard, every resource should have an unique path.
