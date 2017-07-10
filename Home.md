@@ -12,4 +12,4 @@ From now on. It only works on Windows OS (windows XP, Vista, 7, 8, 10) and it al
 4. Real-time monitoring resource (delete, create).
 # Software Architecture
 <img src="https://user-images.githubusercontent.com/29790334/28000614-cdf4e7dc-6561-11e7-9add-8a3006d3546a.png" width="500"><br/>
-sfasdf
+OneM2MBrowser connect with Mobius IoT Server Platform and MQTT Broker. Mobius is a kind of IoT Server Platform collection all oneM2M(IoT Standard) Resources and provides a set of open API witch binding with HTTP, COAP, MQTT protocol for managing resource inside. In oneM2MBrowser case, it retrieve the resource structure by discovery API and display it as GUI and create subscription for necessary resources for receiving resource creating or deleting notification message.
