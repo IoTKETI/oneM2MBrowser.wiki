@@ -1,4 +1,4 @@
-# oneM2MBrowser wiki
+# oneM2MBrowser Wiki
 This is oneM2MBrowser wiki site for introducing the internal architecture and function.
 ## What is oneM2MBrowser?
 oneM2MBrowser is a tool for monitoring the oneM2M resources in the Mobius Yellow Turtle(Mobius-yt). It is working base on oneM2M HTTP RESTful API and MQTT Client. It was designed for helping developer to easily work with Mobius-yt.<br/>
