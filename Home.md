@@ -39,4 +39,4 @@ When you start the oneM2MBrowser you will get a window as above.
 
 
 # References
-* [Mobius API Document](http://www.iotocean.org)
+* [Mobius API Document](https://github.com/IoTKETI/oneM2M-API-Testing)
